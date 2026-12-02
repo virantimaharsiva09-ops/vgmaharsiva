@@ -1,1 +1,395 @@
 
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emina Beauty Promotor | My Portfolio</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Pacifico&display=swap');
+
+:root {
+  --pink: #f5a9cb;
+  --dark-pink: #d95d99;
+  --soft-pink: #fff0f6;
+  --black: #292329;
+  --white: #fff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background-color: #fff9fc;
+  background-image: radial-gradient(#292329 1.2px, transparent 1.2px);
+  background-size: 25px 25px;
+  color: var(--black);
+}
+
+nav {
+  background: white;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 3px solid var(--pink);
+}
+
+.logo {
+  font-family: 'Pacifico', cursive;
+  font-size: 25px;
+  color: var(--dark-pink);
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 22px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--black);
+  font-weight: 800;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: var(--dark-pink);
+}
+
+.hero {
+  margin: 35px auto;
+  width: 88%;
+  max-width: 1100px;
+  background: var(--soft-pink);
+  border: 3px solid white;
+  border-radius: 30px;
+  padding: 65px 8%;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 35px;
+  box-shadow: 0 8px 25px #e9a4c533;
+}
+
+.tag {
+  display: inline-block;
+  background: white;
+  color: var(--dark-pink);
+  padding: 9px 18px;
+  border-radius: 30px;
+  font-weight: 900;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: clamp(35px, 5vw, 58px);
+  line-height: 1.15;
+  margin-bottom: 15px;
+}
+
+.hero h1 span {
+  color: var(--dark-pink);
+  font-family: 'Pacifico', cursive;
+  font-weight: 400;
+}
+
+.hero p {
+  color: #65535e;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  background: var(--dark-pink);
+  color: white;
+  padding: 13px 24px;
+  border-radius: 30px;
+  font-weight: 900;
+  margin: 5px;
+  transition: .3s;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+  background: #bd3d7d;
+}
+
+.photo {
+  width: 100%;
+  max-width: 320px;
+  aspect-ratio: 1 / 1.15;
+  margin: auto;
+  border: 8px solid white;
+  border-radius: 45% 45% 25px 25px;
+  background: #f8d5e5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  overflow: hidden;
+  color: #b3487b;
+  font-weight: 900;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+section {
+  width: 88%;
+  max-width: 1050px;
+  margin: 35px auto;
+  padding: 55px 7%;
+  background: white;
+  border-radius: 28px;
+  border: 3px solid #f9d3e5;
+  text-align: center;
+}
+
+.heading {
+  color: var(--dark-pink);
+  font-size: 32px;
+  font-weight: 900;
+  margin-bottom: 18px;
+}
+
+.subtitle {
+  color: #796b73;
+  line-height: 1.8;
+  max-width: 650px;
+  margin: auto;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.card {
+  background: var(--soft-pink);
+  padding: 25px 15px;
+  border-radius: 20px;
+  border: 2px dashed var(--pink);
+}
+
+.card .emoji {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  color: #c64d88;
+  margin-bottom: 8px;
+}
+
+.card p {
+  color: #76636e;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.contact {
+  background: var(--soft-pink);
+}
+
+.contact-buttons {
+  margin-top: 25px;
+}
+
+footer {
+  background: white;
+  text-align: center;
+  padding: 25px;
+  border-top: 3px solid var(--pink);
+  color: #a45c7d;
+  font-weight: 700;
+}
+
+@media(max-width: 700px) {
+  nav {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav ul {
+    gap: 13px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 40px 7%;
+    text-align: center;
+  }
+
+  .photo {
+    max-width: 250px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .heading {
+    font-size: 27px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">emina.˚♡</div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About Me</a></li>
+    <li><a href="#products">Beauty</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HOME -->
+<div class="hero" id="home">
+  <div>
+    <div class="tag">♡ HELLO, BEAUTY!</div>
+
+    <h1>
+      Let's Glow<br>
+      Together With <span>Emina!</span>
+    </h1>
+
+    <p>
+      Welcome to my little beauty space!
+      Kenali lebih dekat dunia kecantikan bersama
+      saya sebagai Emina Beauty Promotor.
+      Temukan inspirasi, informasi produk,
+      dan tips kecantikan di sini.
+    </p>
+
+    <a href="#about" class="btn">Get to Know Me ♡</a>
+    <a href="#contact" class="btn">Contact Me</a>
+  </div>
+
+  <div class="photo">
+    <span>♡ Upload your photo here ♡</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2 class="heading">About Me ♡</h2>
+
+  <p class="subtitle">
+    Hai, beauty! Kenalin, aku
+    <strong>[NAMA KAMU]</strong>,
+    seorang Emina Beauty Promotor.
+    Aku senang berbagi informasi seputar
+    kecantikan, skincare, makeup, serta
+    membantu kamu menemukan produk yang
+    sesuai dengan kebutuhanmu.
+
+    Yuk, kenalan dan explore beauty together!
+  </p>
+</section>
+
+<!-- BEAUTY -->
+<section id="products">
+  <h2 class="heading">Beauty Corner ✿</h2>
+
+  <p class="subtitle">
+    Explore the beauty world with Emina!
+    Berikut beberapa hal yang bisa kamu temukan
+    melalui website ini.
+  </p>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="emoji">🧴</div>
+      <h3>Skincare</h3>
+      <p>
+        Informasi produk perawatan kulit
+        dan tips menjaga kesehatan kulit.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">💄</div>
+      <h3>Makeup</h3>
+      <p>
+        Kenali berbagai produk makeup
+        untuk menunjang penampilanmu.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🎀</div>
+      <h3>Beauty Tips</h3>
+      <p>
+        Inspirasi dan tips kecantikan
+        untuk tampil percaya diri setiap hari.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <h2 class="heading">Let's Be Friends! 💗</h2>
+
+  <p class="subtitle">
+    Punya pertanyaan seputar produk Emina?
+    Ingin mendapatkan informasi lebih lanjut?
+    Yuk, langsung hubungi aku melalui media sosial!
+  </p>
+
+  <div class="contact-buttons">
+
+    <a class="btn"
+       href="https://wa.me/62XXXXXXXXXX"
+       target="_blank">
+       WhatsApp ♡
+    </a>
+
+    <a class="btn"
+       href="https://instagram.com/USERNAME"
+       target="_blank">
+       Instagram ♡
+    </a>
+
+  </div>
+</section>
+
+<footer>
+  <p>Made with ♡ by [NAMA KAMU]</p>
+  <p>© 2026 Emina Beauty Promotor Portfolio</p>
+</footer>
+
+</body>
+</html>
+
